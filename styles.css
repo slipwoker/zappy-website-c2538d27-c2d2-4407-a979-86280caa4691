@@ -6140,6 +6140,10 @@ div[id*="mic-access-tool-box"] button[class*="reset"] * {
 .site-footer .footer-legal .separator {
   color: var(--secondary-color, var(--secondary, #1F2937)) !important;
 }
+
+.navbar {
+  background-color: #CCEAFF !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
