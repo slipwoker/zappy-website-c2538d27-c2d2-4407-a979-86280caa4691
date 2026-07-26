@@ -7,37 +7,37 @@
 ## Pages
 
 ### בית
-https://mediacreative-c2538d27.zappy5.app
+https://example.com
 שירות המרת קלטות וידאו וסריקת תמונות מקצועי שיחזיר לחיים את הרגעים היקרים שלכם. הפכו VHS, סלילים ואלבומים לפורמט דיגיטלי נגיש ועמיד לדורות. צרו קשר עוד היום!
 
 ### שירותים
-https://mediacreative-c2538d27.zappy5.app/services
+https://example.com/services
 מהמרת קלטות וידאו ועד סריקת אלבומי תמונות – גלו מגוון שירותים להפיכת כל מדיה ישנה לחדשה. שמרו על הסיפורים שלכם בפורמט מודרני ונוח לצפייה. בקרו בעמוד השירותים שלנו.
 
 ### אודות
-https://mediacreative-c2538d27.zappy5.app/about
+https://example.com/about
 בואו להכיר את האנשים מאחורי המרת קלטות וידאו וסריקת תמונות. אנחנו משלבים אהבה לנוסטלגיה עם טכנולוגיה מתקדמת כדי לשמר את הזיכרונות שלכם בצורה המושלמת ביותר.
 
 ### צור קשר
-https://mediacreative-c2538d27.zappy5.app/contact
+https://example.com/contact
 מוכנים להתחיל במסע הדיגיטלי? צרו קשר להמרת קלטות וידאו וסריקת תמונות. נשמח לענות על כל שאלה ולהעניק הצעת מחיר משתלמת לפרויקט שימור הזיכרונות שלכם.
 
 ### תודה - ההודעה התקבלה
-https://mediacreative-c2538d27.zappy5.app/thank-you
+https://example.com/thank-you
 MediaCreative - תודה - ההודעה התקבלה
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://mediacreative-c2538d27.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://mediacreative-c2538d27.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://mediacreative-c2538d27.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://mediacreative-c2538d27.zappy5.app/contact
-- Endpoint: https://mediacreative-c2538d27.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -83,6 +83,6 @@ Media Conversion Services
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://mediacreative-c2538d27.zappy5.app/sitemap.xml
-- Robots: https://mediacreative-c2538d27.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://mediacreative-c2538d27.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt

@@ -2,13 +2,13 @@
 
 A media conversion service that helps customers digitize and convert old media formats. The business likely handles physical media such as VHS tapes, cassettes, film reels, slides, or photos, transforming them into modern digital formats so memories and content can be preserved and accessed today.
 
-Source: https://mediacreative-c2538d27.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הפכו זיכרונות ישנים לקבצים דיגיטליים — MediaCreative
 
-URL: https://mediacreative-c2538d27.zappy5.app
+URL: https://example.com
 Description: שירות המרת קלטות וידאו וסריקת תמונות מקצועי שיחזיר לחיים את הרגעים היקרים שלכם. הפכו VHS, סלילים ואלבומים לפורמט דיגיטלי נגיש ועמיד לדורות. צרו קשר עוד היום!
 
 הפכו זיכרונות ישנים לקבצים דיגיטליים — MediaCreative
@@ -476,7 +476,7 @@ NAS
 
 ## כל פתרונות הדיגיטציה במקום אחד — MediaCreative
 
-URL: https://mediacreative-c2538d27.zappy5.app/services
+URL: https://example.com/services
 Description: מהמרת קלטות וידאו ועד סריקת אלבומי תמונות – גלו מגוון שירותים להפיכת כל מדיה ישנה לחדשה. שמרו על הסיפורים שלכם בפורמט מודרני ונוח לצפייה. בקרו בעמוד השירותים שלנו.
 
 כל פתרונות הדיגיטציה במקום אחד — MediaCreative
@@ -923,7 +923,7 @@ MP4, ProRes (איכות שימור)
 
 ## הצוות שמחזיר את העבר לחיים — MediaCreative
 
-URL: https://mediacreative-c2538d27.zappy5.app/about
+URL: https://example.com/about
 Description: בואו להכיר את האנשים מאחורי המרת קלטות וידאו וסריקת תמונות. אנחנו משלבים אהבה לנוסטלגיה עם טכנולוגיה מתקדמת כדי לשמר את הזיכרונות שלכם בצורה המושלמת ביותר.
 
 הצוות שמחזיר את העבר לחיים — MediaCreative
@@ -1359,7 +1359,7 @@ Description: בואו להכיר את האנשים מאחורי המרת קלט�
 
 ## הזיכרונות שלכם מחכים להתעורר — MediaCreative
 
-URL: https://mediacreative-c2538d27.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים להתחיל במסע הדיגיטלי? צרו קשר להמרת קלטות וידאו וסריקת תמונות. נשמח לענות על כל שאלה ולהעניק הצעת מחיר משתלמת לפרויקט שימור הזיכרונות שלכם.
 
 הזיכרונות שלכם מחכים להתעורר — MediaCreative
@@ -1757,7 +1757,7 @@ Description: מוכנים להתחיל במסע הדיגיטלי? צרו קשר 
 
 ## מדיניות פרטיות
 
-URL: https://mediacreative-c2538d27.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2016,7 +2016,7 @@ MediaCreative ("החברה", "אנו", "שלנו") מחויבת להגן על פ
 
 ## הצהרת נגישות
 
-URL: https://mediacreative-c2538d27.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2284,7 +2284,7 @@ MediaCreative מחויבת להנגיש את השירותים לכלל הציב�
 
 ## תנאי שימוש
 
-URL: https://mediacreative-c2538d27.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2571,7 +2571,7 @@ MediaCreative מספקת Media Conversion Services דרך האתר. השירות
 
 ## תודה - ההודעה התקבלה
 
-URL: https://mediacreative-c2538d27.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: MediaCreative - תודה - ההודעה התקבלה
 
 תודה - ההודעה התקבלה
