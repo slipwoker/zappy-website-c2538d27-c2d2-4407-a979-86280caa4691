@@ -6084,6 +6084,62 @@ div[id*="mic-access-tool-box"] button[class*="reset"] * {
 }
 /* /Zappy custom logo size */
 
+
+.site-footer, .site-footer p, .site-footer span, .site-footer li, .site-footer a, .site-footer h1, .site-footer h2, .site-footer h3, .site-footer h4, .site-footer h5, .site-footer h6 {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer a:hover {
+  color: var(--primary-color, var(--primary, #2563EB)) !important;
+}
+
+.site-footer .contact-icon, .site-footer .footer-social a {
+  color: var(--primary-color, var(--primary, #2563EB)) !important;
+}
+
+.site-footer .footer-bottom {
+  border-top-color: #D1D5DB !important;
+}
+
+.site-footer .contact-list a {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .contact-list li {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .contact-list span {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .footer-legal a {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .copyright p {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .footer-description {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .footer-bottom a {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .footer-bottom p {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .footer-bottom span:not(.separator) {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
+
+.site-footer .footer-legal .separator {
+  color: var(--secondary-color, var(--secondary, #1F2937)) !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
